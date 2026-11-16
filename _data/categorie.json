@@ -1,14 +1,94 @@
 [
   {
     "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
+    "descrizione": "Novità, approfondimenti e dietro le quinte"
   },
   {
-    "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
+    "nome": "Arte Antica e Barocca",
+    "descrizione": "Dai maestri antichi al Barocco: le radici della pittura occidentale"
   },
   {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
+    "nome": "Arte Medievale e Gotica",
+    "descrizione": "Affreschi, miniature e cattedrali: mille anni di arte tra fede e simbolo"
+  },
+  {
+    "nome": "Rinascimento",
+    "descrizione": "L'epoca di Leonardo, Michelangelo e Raffaello: la riscoperta della prospettiva e dell'uomo al centro dell'arte"
+  },
+  {
+    "nome": "Neoclassicismo",
+    "descrizione": "Il ritorno all'ordine e alla bellezza classica tra Settecento e Ottocento"
+  },
+  {
+    "nome": "Romanticismo",
+    "descrizione": "Il ponte tra classicismo e modernità: emozione, natura e sublime"
+  },
+  {
+    "nome": "Impressionismo",
+    "descrizione": "Monet, Renoir e la luce colta al volo: la pittura esce dall'atelier"
+  },
+  {
+    "nome": "Art Nouveau e Liberty",
+    "descrizione": "Linee sinuose, natura e decorazione: l'arte entra nella vita di tutti i giorni"
+  },
+  {
+    "nome": "Fauvismo",
+    "descrizione": "Matisse e Derain: il colore sfrenato che ha aperto la strada alle avanguardie del Novecento"
+  },
+  {
+    "nome": "Cubismo",
+    "descrizione": "Picasso e Braque frammentano la forma: la rivoluzione geometrica del Novecento"
+  },
+  {
+    "nome": "Futurismo",
+    "descrizione": "Velocità, macchine e modernità: l'avanguardia italiana di Boccioni e Balla"
+  },
+  {
+    "nome": "Dadaismo",
+    "descrizione": "Duchamp e l'arte come provocazione: il rifiuto di ogni regola"
+  },
+  {
+    "nome": "Surrealismo",
+    "descrizione": "Dalì, Magritte e l'arte dell'inconscio: sogni, simboli e immagini impossibili"
+  },
+  {
+    "nome": "Espressionismo Astratto",
+    "descrizione": "Pollock, Rothko e la scuola di New York: gesto, colore e pittura senza figura"
+  },
+  {
+    "nome": "Arte Moderna",
+    "descrizione": "Da Impressionismo a Pop Art: la rivoluzione visiva tra Otto e Novecento"
+  },
+  {
+    "nome": "Pop Art",
+    "descrizione": "Warhol, Lichtenstein e la cultura di massa trasformata in arte"
+  },
+  {
+    "nome": "Arte Concettuale",
+    "descrizione": "Quando l'idea conta più dell'oggetto: dagli anni Sessanta a oggi"
+  },
+  {
+    "nome": "Arte Contemporanea",
+    "descrizione": "Le tendenze e i movimenti artistici dal secondo dopoguerra a oggi"
+  },
+  {
+    "nome": "Street Art e Arte Urbana",
+    "descrizione": "Da Banksy ai muralisti contemporanei: la città come galleria a cielo aperto"
+  },
+  {
+    "nome": "Fotografia d'Arte",
+    "descrizione": "Dai pionieri dell'Ottocento ai grandi autori contemporanei: quando l'immagine diventa opera"
+  },
+  {
+    "nome": "Scultura",
+    "descrizione": "Dal marmo al bronzo fino alle installazioni: la forma nello spazio"
+  },
+  {
+    "nome": "Arte Digitale",
+    "descrizione": "Digital art, pixel art e arte generativa: la creatività nell'era del software"
+  },
+  {
+    "nome": "Ukiyo-e",
+    "descrizione": "La stampa giapponese che ha rivoluzionato l'arte occidentale"
   }
 ]

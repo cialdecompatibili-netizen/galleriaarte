@@ -4,11 +4,91 @@
     "descrizione": "News, insights and behind the scenes"
   },
   {
-    "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
+    "nome": "Ancient and Baroque Art",
+    "descrizione": "From the old masters to the Baroque: the roots of Western painting"
   },
   {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
+    "nome": "Medieval and Gothic Art",
+    "descrizione": "Frescoes, miniatures and cathedrals: a thousand years of art between faith and symbol"
+  },
+  {
+    "nome": "Renaissance",
+    "descrizione": "The age of Leonardo, Michelangelo and Raphael: perspective rediscovered and man at the centre of art"
+  },
+  {
+    "nome": "Neoclassicism",
+    "descrizione": "The return to order and classical beauty between the 18th and 19th centuries"
+  },
+  {
+    "nome": "Romanticism",
+    "descrizione": "The bridge between classicism and modernity: emotion, nature and the sublime"
+  },
+  {
+    "nome": "Impressionism",
+    "descrizione": "Monet, Renoir and light caught on the fly: painting leaves the studio"
+  },
+  {
+    "nome": "Art Nouveau and Liberty Style",
+    "descrizione": "Flowing lines, nature and decoration: art enters everyday life"
+  },
+  {
+    "nome": "Fauvism",
+    "descrizione": "Matisse and Derain: the wild colour that opened the way to the 20th-century avant-gardes"
+  },
+  {
+    "nome": "Cubism",
+    "descrizione": "Picasso and Braque break up form: the geometric revolution of the 20th century"
+  },
+  {
+    "nome": "Futurism",
+    "descrizione": "Speed, machines and modernity: the Italian avant-garde of Boccioni and Balla"
+  },
+  {
+    "nome": "Dada",
+    "descrizione": "Duchamp and art as provocation: the rejection of every rule"
+  },
+  {
+    "nome": "Surrealism",
+    "descrizione": "Dalí, Magritte and the art of the unconscious: dreams, symbols and impossible images"
+  },
+  {
+    "nome": "Abstract Expressionism",
+    "descrizione": "Pollock, Rothko and the New York School: gesture, colour and painting without figures"
+  },
+  {
+    "nome": "Modern Art",
+    "descrizione": "From Impressionism to Pop Art: the visual revolution of the 19th and 20th centuries"
+  },
+  {
+    "nome": "Pop Art",
+    "descrizione": "Warhol, Lichtenstein and mass culture turned into art"
+  },
+  {
+    "nome": "Conceptual Art",
+    "descrizione": "When the idea matters more than the object: from the 1960s to today"
+  },
+  {
+    "nome": "Contemporary Art",
+    "descrizione": "Trends and artistic movements from the post-war period to today"
+  },
+  {
+    "nome": "Street Art and Urban Art",
+    "descrizione": "From Banksy to contemporary muralists: the city as an open-air gallery"
+  },
+  {
+    "nome": "Art Photography",
+    "descrizione": "From 19th-century pioneers to great contemporary authors: when the image becomes a work of art"
+  },
+  {
+    "nome": "Sculpture",
+    "descrizione": "From marble to bronze to installations: form in space"
+  },
+  {
+    "nome": "Digital Art",
+    "descrizione": "Digital art, pixel art and generative art: creativity in the age of software"
+  },
+  {
+    "nome": "Ukiyo-e",
+    "descrizione": "The Japanese print that revolutionised Western art"
   }
 ]

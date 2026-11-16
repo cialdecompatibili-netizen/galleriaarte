@@ -1,14 +1,12 @@
 ---
 layout: single
-ref: cat-guide
-title: "Guides"
-permalink: /en/blog/guides/
-categoria: "Guides"
+ref: cat-arte-concettuale
+title: "Conceptual Art"
+permalink: /en/blog/conceptual-art/
+categoria: "Conceptual Art"
 author_profile: false
 classes: wide
 lang: en
 locale: en
-tr: tradotto
-tr_hash: 33ywvq
 ---
 {% include lista-categoria.html cat=page.categoria %}

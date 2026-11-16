@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-guide
-title: "Guide"
-permalink: /blog/guide/
-categoria: "Guide"
+ref: cat-rinascimento
+title: "Rinascimento"
+permalink: /blog/rinascimento/
+categoria: "Rinascimento"
 author_profile: false
 classes: wide
 ---
