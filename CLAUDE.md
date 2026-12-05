@@ -127,3 +127,9 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Si ferma se la repo ha modifiche non committate (foto_sito fa `git add -A`): committarle o usare `--forza`. Se la foto manca non pubblica nulla e lo dice. Opzioni: `--no-foto`, `--no-push`, `--no-api` (watcher Chrome).
 - La foto va online subito: guardarla DOPO su `assets/images/prodotti/<id>.webp` o sul sito e rifarla con `foto_sito.py --repo . --ids <id> --extra "..."` se non va. Dare a Mirco solo l'URL online della categoria e del prodotto.
 - Copia del template: l'originale e' `Desktop\gemini_auto\core\prodotto.py`; se si corregge uno, allineare l'altro.
+
+## Blog demo: seconda passata dettagliata (05/12/2026)
+- Prima passata: 102 articoli in _posts/ (88 brevi con 'Approfondimento in arrivo' + 14 apripista completi). Seconda passata = sostituire il corpo breve con biografia + '## Lo stile' + '## Opere celebri' + invito allo shop (modello: picasso).
+- Fatte: Rinascimento (Michelangelo, Raffaello, Botticelli, Tiziano), Arte Antica e Barocca (Caravaggio, Rembrandt, Bernini, Velazquez).
+- Da fare: tutte le altre categorie (cercare i file con 'Approfondimento in arrivo' in _posts/). Script modello: Desktop\claudetemp\dettaglio2.py (dizionario slug -> testi, tiene il front matter). Poche categorie per volta per risparmiare crediti.
+
