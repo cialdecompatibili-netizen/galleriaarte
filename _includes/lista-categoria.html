@@ -74,6 +74,7 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
     <nav class="cl-topics" aria-label="{{ t_other }}">
       <a href="{% include url-ref.html ref="blog" %}"{% if all_mode %} class="on" aria-current="page"{% endif %}>{{ t_all }}</a>
       {%- assign cats_all = posts_l | map: "categories" | join: "," | split: "," | uniq | sort -%}
+      {%- if all_mode -%}{%- assign cats_all = cdat_all | map: "nome" | where_exp: "c", "c != 'blog'" -%}{%- endif -%}
       {%- for c in cats_all -%}
       {%- assign cp = site.pages | where: "categoria", c | first -%}
       {%- if cp %}<a href="{{ cp.url | relative_url }}"{% if c == cat_nome %} class="on" aria-current="page"{% endif %}>{{ c }}</a>{% endif -%}
