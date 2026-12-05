@@ -133,3 +133,4 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Fatte: Rinascimento (Michelangelo, Raffaello, Botticelli, Tiziano), Arte Antica e Barocca (Caravaggio, Rembrandt, Bernini, Velazquez).
 - Da fare: tutte le altre categorie (cercare i file con 'Approfondimento in arrivo' in _posts/). Script modello: Desktop\claudetemp\dettaglio2.py (dizionario slug -> testi, tiene il front matter). Poche categorie per volta per risparmiare crediti.
 
+- 05/12/2026: aggiunti 67 articoli leggeri (3-4 nuovi per ogni categoria, ora 169 post). Script: Desktop\claudetemp\nuovi_articoli2.py (basta aggiungere righe). Le seconde passate dettagliate restano da fare per tutti i 'Approfondimento in arrivo'.
